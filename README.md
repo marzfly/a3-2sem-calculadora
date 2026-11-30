@@ -15,6 +15,8 @@ Thaís Augusta Pereira de Miranda | 4261216308 | Dev Módulo Diferencial
 
 **Crédito de implementação:** a estrutura HTML original do módulo de matrizes foi desenvolvida por [Gabrielly da Silva Cunha (@gabbycunha)](https://github.com/gabbycunha) e enviada para integração ao projeto. A integração, a estilização e os ajustes posteriores foram realizados em etapas separadas. A autoria desse HTML não implica autoria do JavaScript do módulo.
 
+A contribuição de Gabrielly contempla a estrutura dos campos de linhas e colunas das matrizes A e B, a seleção de operação, o campo do escalar e a área de apresentação do resultado.
+
 **Crédito de implementação:** a implementação original do módulo de análise combinatória foi desenvolvida por [Bernardo Rocha Fernando (@bernardo486)](https://github.com/bernardo486), com integração e ajustes posteriores em etapas separadas.
 
 **Crédito de implementação:** a implementação original do módulo de funções foi desenvolvida por [Arthur Cantarutti Caldeira (@kkkantarutty)](https://github.com/kkkantarutty). A integração, as correções e a ampliação para expressões foram realizadas posteriormente.
