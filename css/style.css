@@ -436,6 +436,45 @@ select:focus-visible {
   font-size: 12px;
 }
 
+/* O histórico fica recolhido para não ocupar espaço no teclado. */
+.calculadora-basica .historico-calculadora {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px dashed #777950;
+}
+
+.calculadora-basica #lista-historico {
+  list-style: none;
+  padding: 0;
+}
+
+.calculadora-basica #lista-historico li {
+  margin: 12px 0;
+  padding: 12px;
+  background-color: #e5e2c8;
+  border-left: 3px solid #656b43;
+  overflow-wrap: anywhere;
+}
+
+.calculadora-basica #lista-historico p {
+  margin: 0 0 8px;
+}
+
+.calculadora-basica #lista-historico button,
+.calculadora-basica #limpar-historico {
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+.calculadora-basica #limpar-historico:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.calculadora-basica #aviso-historico {
+  font-size: 13px;
+}
+
 .calculadora-basica summary {
   cursor: pointer;
 }

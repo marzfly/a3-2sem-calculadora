@@ -41,9 +41,12 @@ Não é necessário instalar dependências ou iniciar um servidor. O gráfico da
 - Logaritmo decimal (`log`), logaritmo natural (`ln`) e constantes π e e.
 - Fatorial, inverso, troca de sinal e porcentagem.
 - Teclas para limpar o visor e apagar o último caractere.
+- Histórico recolhido com os dez últimos cálculos válidos, recuperação da entrada e botão para limpar o histórico.
 - Mensagens para expressões inválidas e operações como divisão por zero.
 
 As funções científicas são aplicadas ao resultado da expressão no visor. Por exemplo, digite `30` e clique em `sen`, com DEG selecionado, para obter aproximadamente `0,5`. Para calcular uma potência, use `2`, `xʸ`, `3` e `=` para obter `8`. A tecla `%` divide o valor do visor por 100; o fatorial aceita inteiros de 0 a 170.
+
+O histórico existe apenas na calculadora científica e é salvo no próprio navegador com `localStorage`. “Usar novamente” recupera a expressão ou entrada original e a unidade DEG/RAD; para funções acionadas por botão, a interface indica qual função pressionar para repetir. AC limpa o visor sem apagar o histórico. Se o armazenamento estiver bloqueado, o histórico funciona apenas enquanto a página estiver aberta.
 
 ### Análise combinatória
 

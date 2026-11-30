@@ -1,6 +1,18 @@
 ﻿# Relatório de QA — Calculadora Euler
 
-**Avaliação mais recente:** 19/11/2026. Revisão dos arquivos locais após a integração do módulo de raízes do segundo grau.
+## Complemento — histórico da calculadora científica (30/11/2026)
+
+Foi acrescentado histórico somente à calculadora científica, recolhido abaixo do teclado. Ele guarda no navegador os dez cálculos válidos mais recentes, incluindo a unidade dos ângulos e a função utilizada. A reutilização recupera a entrada original; quando o cálculo veio de um botão científico, uma mensagem orienta qual botão pressionar novamente.
+
+Nesta alteração passaram **25 verificações no Edge** e os **77 testes matemáticos atualmente existentes**. Foram conferidos: estado vazio, cálculos válidos, exclusão de erros, seno em graus, reutilização, fatorial, limite de dez itens, persistência após recarregamento, limpeza persistente, independência do botão AC, JSON inválido, formato inválido salvo, exibição segura de texto, larguras de 1440, 390 e 320 pixels, cálculo por Enter e funcionamento com armazenamento bloqueado. Também foi conferida a ausência do componente em Funções e Matrizes. Não foram observadas exceções JavaScript não tratadas nessa execução.
+
+Roteiro manual: calcular `2+3`, abrir o histórico, recarregar e conferir o registro; usar “Usar novamente” para recuperar a expressão; calcular `1/0` e confirmar que o erro não cria registro; limpar o histórico e recarregar para conferir que continua vazio. Calcular `30` com `sen` em DEG, mudar para RAD e recuperar o registro: a entrada e DEG devem ser restaurados, com orientação para pressionar `sen`.
+
+Os dados são locais ao navegador e à origem do site, sem sincronização entre dispositivos. Navegação privada, limpeza dos dados do site e bloqueio de armazenamento podem impedir persistência. Os arquivos temporários da verificação foram removidos; esta seção registra os resultados, sem acrescentar automação de navegador ao repositório.
+
+---
+
+**Avaliação anterior:** 19/11/2026. Revisão dos arquivos locais após a integração do módulo de raízes do segundo grau.
 
 ## Parecer
 
