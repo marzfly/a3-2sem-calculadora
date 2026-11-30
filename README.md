@@ -13,9 +13,9 @@ Guilherme Augusto Honorato dos Santos | 4261210846 | QA / Testes
 Mariana de Paula Duarte | 4261214425 | Líder Técnica
 Thaís Augusta Pereira de Miranda | 4261216308 | Dev Módulo Diferencial
 
-**Crédito de implementação:** a estrutura HTML original do módulo de matrizes foi desenvolvida por [Gabrielly da Silva Cunha (@gabbycunha)](https://github.com/gabbycunha) e enviada para integração ao projeto. A integração, a estilização e os ajustes posteriores foram realizados em etapas separadas. A autoria desse HTML não implica autoria do JavaScript do módulo.
+**Responsável pelo módulo de matrizes (HTML e JavaScript):** [Gabrielly da Silva Cunha (@gabbycunha)](https://github.com/gabbycunha). A estrutura HTML original foi enviada para integração ao projeto. A integração, a estilização, as correções e os testes foram realizados em etapas separadas, com apoio de IA conforme descrito no relatório de QA.
 
-A contribuição de Gabrielly contempla a estrutura dos campos de linhas e colunas das matrizes A e B, a seleção de operação, o campo do escalar e a área de apresentação do resultado.
+A responsabilidade pelo módulo abrange a interface das matrizes A e B e o JavaScript de criação dos campos, leitura das entradas e operações. Os registros de integração e QA permanecem separados dessa responsabilidade.
 
 **Crédito de implementação:** a implementação original do módulo de análise combinatória foi desenvolvida por [Bernardo Rocha Fernando (@bernardo486)](https://github.com/bernardo486), com integração e ajustes posteriores em etapas separadas.
 

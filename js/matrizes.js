@@ -1,4 +1,6 @@
 // Atalho para buscar um elemento pelo id.
+// Responsável pelo módulo de matrizes (HTML e JavaScript): Gabrielly da Silva Cunha (@gabbycunha).
+// Integração, correções e testes foram realizados em etapas separadas, com apoio de IA.
 function elemento(id) {
   return document.getElementById(id);
 }
