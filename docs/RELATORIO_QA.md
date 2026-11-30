@@ -1,5 +1,11 @@
 ﻿# Relatório de QA — Calculadora Euler
 
+## Teste manual em celular — 30/11/2026
+
+Guilherme Augusto Honorato dos Santos realizou um teste manual da interface em um celular físico e relatou que a apresentação ficou boa no aparelho utilizado. Essa verificação complementa os testes de largura feitos no navegador de computador.
+
+O resultado registrado é a avaliação visual positiva da interface. O modelo do aparelho, o sistema operacional, o navegador e os cenários específicos não foram informados. Este registro não altera a contagem de testes automatizados nem significa validação de todos os cálculos no celular.
+
 ## Complemento — histórico da calculadora científica (30/11/2026)
 
 Foi acrescentado histórico somente à calculadora científica, recolhido abaixo do teclado. Ele guarda no navegador os dez cálculos válidos mais recentes, incluindo a unidade dos ângulos e a função utilizada. A reutilização recupera a entrada original; quando o cálculo veio de um botão científico, uma mensagem orienta qual botão pressionar novamente.
@@ -121,7 +127,7 @@ Os dois arquivos de teste matemático foram mantidos na pasta `tests`. Com Node.
 node --test tests/matematica.test.cjs tests/raizes.test.cjs
 ```
 
-Resultado esperado nesta versão: **75 testes aprovados, zero falhas**. Não é necessário instalar pacotes npm.
+Resultado esperado na suíte atual: **77 testes aprovados, zero falhas**. A rodada de 19/11 apresentada na tabela acima continha 75 testes; dois testes de apresentação das raízes foram acrescentados posteriormente. Não é necessário instalar pacotes npm.
 
 Para verificar a interface manualmente:
 
@@ -153,7 +159,7 @@ A verificação técnica não confirma requisitos externos ao código: aceite do
 
 ## Limites
 
-Foi usado Microsoft Edge headless no Windows, com servidor HTTP local e uma verificação de uso direto do HTML. Não houve teste em Safari, Firefox, aparelhos físicos ou leitor de tela. A acessibilidade foi revista parcialmente; não há certificação de conformidade.
+Os testes automatizados de interface usaram Microsoft Edge headless no Windows, com servidor HTTP local e uma verificação de uso direto do HTML. Em 30/11, Guilherme também relatou avaliação visual positiva em um celular físico, conforme o registro manual no início deste relatório. Não há registro de teste específico em Safari, Firefox ou leitor de tela. A acessibilidade foi revista parcialmente; não há certificação de conformidade.
 
 O gráfico é amostrado em 101 pontos. Singularidades entre os pontos podem não ser detectadas. O tipo `Number` continua sujeito à precisão de ponto flutuante; em raízes, casos abaixo da faixa confiável são recusados com aviso em vez de fornecer uma classificação enganosa. A combinatória usa `BigInt` para os inteiros grandes.
 
